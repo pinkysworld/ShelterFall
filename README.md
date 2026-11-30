@@ -1,6 +1,6 @@
-# Shelter Fall — Website
+# Nightwall — Website
 
-Official website for **Shelter Fall**, a post-apocalyptic survival strategy game for iOS.
+Official website for **Nightwall**, a post-apocalyptic survival strategy game for iOS.
 
 ## 🌐 Pages
 
@@ -80,4 +80,4 @@ Once deployed, use these URLs in App Store Connect:
 
 ## License
 
-© 2025 Shelter Fall. All rights reserved.
+© 2025 Nightwall. All rights reserved.
