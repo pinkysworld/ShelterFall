@@ -46,7 +46,7 @@
     <h3>Data we process directly</h3>
     <ul>
       <li>Gameplay progress and settings stored on your device (for example UserDefaults on iOS, app storage on Android, and local save files).</li>
-      <li>Optional iCloud sync data (iOS only; the Android version has no cloud sync): when you tap <em>Sync Now</em> in Settings &gt; iCloud Sync, your current run and your meta progress are copied to the iCloud key-value storage of your Apple Account. Apple stores this data; we cannot access it.</li>
+      <li>Optional iCloud sync data (iOS only; the Android version has no cloud sync): when you tap <em>Sync Now</em> in Settings &gt; iCloud Sync, your current run and your meta progress are copied to the iCloud key-value storage of your Apple Account. In addition, after a star-pack purchase or a spend of bought stars, the app automatically stores a record of star purchases (Apple transaction number and number of stars) and of spent bought stars there, so unspent bought stars reach your other devices. Apple stores this data; we cannot access it.</li>
       <li>Optional Game Center (iOS): if you are signed in to Game Center, the app reports leaderboard scores (best day, total kills, victories) and unlocked achievements to Apple Game Center under your Game Center profile. Apple processes this data under its own privacy policy, and other players may see leaderboard entries depending on your Game Center settings. The game works without Game Center.</li>
     </ul>
 
@@ -101,7 +101,7 @@
     <p>If GDPR applies to you, you may have rights to access, rectification, erasure, restriction, objection, and data portability, plus the right to withdraw consent at any time.</p>
     <ul>
       <li>Withdraw ad consent in-app: Settings &gt; Privacy &gt; Review Ad Consent (also available after buying Remove Ads)</li>
-      <li>Delete game data: Settings &gt; Reset All Progress deletes local saves, stats and meta progress as well as the iCloud copy of the run and meta progress</li>
+      <li>Delete game data: Settings &gt; Reset All Progress deletes local saves, stats and meta progress as well as the iCloud copy of the run and meta progress. Unspent bought stars, their purchase record (locally and in iCloud) and Remove Ads are kept, because they were paid for</li>
       <li>Game Center: sign out in iOS Settings &gt; Game Center; Game Center data can be managed or deleted through Apple (<a href="https://privacy.apple.com" target="_blank" rel="noopener">privacy.apple.com</a>)</li>
       <li>Change ATT setting in iOS: Settings &gt; Privacy &amp; Security &gt; Tracking</li>
       <li>Reset or delete the Advertising ID on Android: Settings &gt; Privacy &gt; Ads (or Settings &gt; Google &gt; Ads)</li>
@@ -112,7 +112,7 @@
     <h2>9. Data Retention</h2>
     <ul>
       <li>Local game data remains on your device until you delete the app or use Reset All Progress.</li>
-      <li>The optional iCloud copy remains in your Apple Account until the next Sync Now replaces it or you use Reset All Progress in the game. Deleting the app does not delete the iCloud copy.</li>
+      <li>The optional iCloud copy remains in your Apple Account until the next Sync Now replaces it or you use Reset All Progress in the game. The star purchase record (a few hundred bytes) is deliberately not deleted by Reset All Progress, because it protects stars you paid for; it stays in the app's iCloud storage in your Apple Account. Deleting the app does not delete the iCloud data.</li>
       <li>Game Center scores and achievements are kept by Apple until you delete them through Apple.</li>
       <li>Retention periods for ad-related data are determined by Google according to their policies.</li>
     </ul>
