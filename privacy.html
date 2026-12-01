@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Shelter Fall</title>
-  <meta name="description" content="Privacy Policy for Shelter Fall iOS game.">
+  <title>Privacy Policy — Brinkhold</title>
+  <meta name="description" content="Privacy Policy for Brinkhold iOS game.">
   <link rel="canonical" href="https://shelterfall.minh.systems/privacy">
   <link rel="apple-touch-icon" sizes="180x180" href="images/app-icon-180.png">
   <link rel="stylesheet" href="css/style.css">
@@ -16,8 +16,8 @@
   <nav class="nav">
     <div class="nav-inner">
       <a href="index.html" class="nav-brand">
-        <img src="images/app-icon-512.png" alt="Shelter Fall Icon">
-        Shelter Fall
+        <img src="images/app-icon-512.png" alt="Brinkhold Icon">
+        Brinkhold
       </a>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
@@ -32,12 +32,12 @@
   <!-- Content -->
   <div class="page">
     <h1>Privacy Policy (GDPR / DSGVO)</h1>
-    <span class="updated">Last updated: November 11, 2026</span>
+    <span class="updated">Last updated: November 30, 2026</span>
 
-    <p>This Privacy Policy explains how Shelter Fall processes data when you use the iOS app. We aim to keep data processing minimal and transparent.</p>
+    <p>This Privacy Policy explains how Brinkhold processes data when you use the iOS app. We aim to keep data processing minimal and transparent.</p>
 
     <h2>1. Controller (Verantwortlicher)</h2>
-    <p>Controller for Shelter Fall:<br>
+    <p>Controller for Brinkhold:<br>
       Michel Nguyen<br>
       Email: <a href="mailto:mip@gmx.biz">mip@gmx.biz</a>
     </p>
@@ -46,23 +46,26 @@
     <h3>Data we process directly</h3>
     <ul>
       <li>Gameplay progress and settings stored on your device (for example UserDefaults on iOS, app storage on Android, and local save files).</li>
-      <li>Optional iCloud sync data, if you use iCloud on your Apple device and sync is enabled (iOS only; the Android version has no cloud sync).</li>
+      <li>Optional iCloud sync data (iOS only; the Android version has no cloud sync): when you tap <em>Sync Now</em> in Settings &gt; iCloud Sync, your current run and your meta progress are copied to the iCloud key-value storage of your Apple Account. In addition, after a star-pack purchase or a spend of bought stars, the app automatically stores a record of star purchases (Apple transaction number and number of stars) and of spent bought stars there, so unspent bought stars reach your other devices. Apple stores this data; we cannot access it.</li>
+      <li>Optional Game Center (iOS): if you are signed in to Game Center, the app reports leaderboard scores (best day, total kills, victories) and unlocked achievements to Apple Game Center under your Game Center profile. Apple processes this data under its own privacy policy, and other players may see leaderboard entries depending on your Game Center settings. The game works without Game Center.</li>
     </ul>
 
     <h3>Data we do not collect directly</h3>
-    <p>We do not require account registration and we do not run our own analytics or profile database for Shelter Fall users.</p>
+    <p>We do not require account registration and we do not run our own analytics or profile database for Brinkhold users.</p>
 
     <h3>In-app purchase processing</h3>
     <p>Optional purchases (Remove Ads, star packs) are processed by Apple (StoreKit/App Store) on iOS and by Google Play Billing on Android. We do not receive your payment card or bank details. On Android the app receives a purchase token from Google Play to verify and restore the purchase.</p>
 
     <h2>3. Advertising, UMP Consent, ATT, IDFA, and Android Advertising ID</h2>
-    <p>If ads are enabled (no "Remove Ads" purchase), Shelter Fall uses Google AdMob.</p>
+    <p>If ads are enabled (no "Remove Ads" purchase), Brinkhold uses Google AdMob.</p>
     <ul>
       <li>For users in the EEA, UK, and Switzerland, the app uses Google's User Messaging Platform (UMP) to show consent messages and collect/update privacy choices.</li>
-      <li>On iOS, the app requests tracking permission via Apple's App Tracking Transparency (ATT) before accessing IDFA.</li>
+      <li>On iOS, the app requests tracking permission via Apple's App Tracking Transparency (ATT) before accessing IDFA. The ATT prompt is only shown after the consent step has finished: in regions where no consent message is required, or after you granted consent for personalised ads in the consent message. It is not shown if you declined personalised ads or if your consent status could not be determined (for example because the consent form could not be loaded).</li>
+      <li>No ad is requested before the consent step of the current app start has finished, and never for players who bought Remove Ads.</li>
       <li>If ATT is denied, the app does not access IDFA. Ads may still be shown in a non-personalized/contextual way.</li>
       <li>On Android, Google AdMob may use the Android Advertising ID (AAID) in line with your consent choices. You can reset or delete it in Android settings (Settings &gt; Privacy &gt; Ads, or Settings &gt; Google &gt; Ads, depending on the device).</li>
-      <li>You can review consent choices in the app: Settings &gt; Privacy &amp; Ads &gt; Review Ad Consent.</li>
+      <li>You can review or withdraw consent choices in the app: Settings &gt; Privacy &gt; Review Ad Consent (open Settings from the main menu or with the gear during a run). This entry stays available after buying Remove Ads. While the form is open no ad is requested or shown, and ads loaded under your previous choice are discarded; new ads are only requested under your current choice.</li>
+      <li>To report an inappropriate ad, use Settings &gt; Privacy &gt; Report an Ad to email us. Ads are displayed by Google; if an ad shows Google's AdChoices icon, you can also use it to see why the ad was shown.</li>
     </ul>
 
     <h2>4. Categories of Data Processed by Ad Providers</h2>
@@ -71,8 +74,10 @@
       <li>Identifiers (IDFA on iOS only if ATT permission is granted; Android Advertising ID on Android)</li>
       <li>IP address and approximate location derived from IP</li>
       <li>Device and app information (model, OS, app version)</li>
-      <li>Ad performance and interaction events (impressions, clicks)</li>
+      <li>Ad interaction events (impressions, clicks, video views)</li>
+      <li>Diagnostic information collected by the Google Mobile Ads and User Messaging Platform SDKs, such as crash logs and performance data (for example app launch time or ad loading time), which Google uses for analytics, fraud prevention and to keep the ad service working</li>
     </ul>
+    <p>The game itself runs no crash reporting or analytics service of its own. If you turned on <em>Share With App Developers</em> in iOS (Settings &gt; Privacy &amp; Security &gt; Analytics &amp; Improvements), Apple may share crash reports and usage statistics with us without identifying you.</p>
 
     <h2>5. Legal Bases under GDPR (Art. 6 DSGVO)</h2>
     <ul>
@@ -85,7 +90,7 @@
     <h2>6. Third-Party Recipients</h2>
     <ul>
       <li><strong>Google AdMob / Google LLC</strong> (ads and consent tools): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-      <li><strong>Apple (App Store, StoreKit, iCloud)</strong>, iOS version: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
+      <li><strong>Apple (App Store, StoreKit, iCloud, Game Center)</strong>, iOS version: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
       <li><strong>Google Play (distribution and Play Billing)</strong>, Android version: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
     </ul>
 
@@ -95,7 +100,9 @@
     <h2>8. Your Rights under GDPR / DSGVO</h2>
     <p>If GDPR applies to you, you may have rights to access, rectification, erasure, restriction, objection, and data portability, plus the right to withdraw consent at any time.</p>
     <ul>
-      <li>Withdraw ad consent in-app: Settings &gt; Privacy &amp; Ads &gt; Review Ad Consent</li>
+      <li>Withdraw ad consent in-app: Settings &gt; Privacy &gt; Review Ad Consent (also available after buying Remove Ads)</li>
+      <li>Delete game data: Settings &gt; Reset All Progress deletes local saves, stats and meta progress as well as the iCloud copy of the run and meta progress. Unspent bought stars, their purchase record (locally and in iCloud) and Remove Ads are kept, because they were paid for</li>
+      <li>Game Center: sign out in iOS Settings &gt; Game Center; Game Center data can be managed or deleted through Apple (<a href="https://privacy.apple.com" target="_blank" rel="noopener">privacy.apple.com</a>)</li>
       <li>Change ATT setting in iOS: Settings &gt; Privacy &amp; Security &gt; Tracking</li>
       <li>Reset or delete the Advertising ID on Android: Settings &gt; Privacy &gt; Ads (or Settings &gt; Google &gt; Ads)</li>
       <li>For Google-processed ad data, rights can also be exercised via Google according to their policy.</li>
@@ -104,12 +111,14 @@
 
     <h2>9. Data Retention</h2>
     <ul>
-      <li>Local game data remains on your device until you delete the app or reset app data.</li>
+      <li>Local game data remains on your device until you delete the app or use Reset All Progress.</li>
+      <li>The optional iCloud copy remains in your Apple Account until the next Sync Now replaces it or you use Reset All Progress in the game. The star purchase record (a few hundred bytes) is deliberately not deleted by Reset All Progress, because it protects stars you paid for; it stays in the app's iCloud storage in your Apple Account. Deleting the app does not delete the iCloud data.</li>
+      <li>Game Center scores and achievements are kept by Apple until you delete them through Apple.</li>
       <li>Retention periods for ad-related data are determined by Google according to their policies.</li>
     </ul>
 
     <h2>10. Children's Privacy</h2>
-    <p>Shelter Fall is not directed to children under 13. If you believe that personal data of a child has been processed via third-party services in connection with the app, contact us and we will review the request.</p>
+    <p>Brinkhold is not directed to children under 13. If you believe that personal data of a child has been processed via third-party services in connection with the app, contact us and we will review the request.</p>
 
     <h2>11. Changes to This Policy</h2>
     <p>We may update this policy to reflect legal, technical, or product changes. The "Last updated" date at the top shows the current version.</p>
@@ -129,7 +138,7 @@
         <a href="terms.html">Terms of Service</a>
         <a href="presskit.html">Press Kit</a>
       </div>
-      <p class="footer-copy">&copy; 2026 Shelter Fall. All rights reserved.</p>
+      <p class="footer-copy">&copy; 2026 Brinkhold. All rights reserved.</p>
     </div>
   <!-- Minh Nguyen Studios -->
 <div class="minh-studio" style="clear:both;margin:20px auto 0;text-align:center;font-size:13px;line-height:1.6">
